@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hello Books | Online Bookstore</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>📚 Hello Books</h1>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#categories">Categories</a>
+            <a href="#books">Books</a>
+            <a href="#cart">My Cart 🛒</a>
+        </nav>
+    </header>
+
+    <main id="home">
+
+        <section class="hero">
+            <h2>Find Your Next Favorite Book</h2>
+            <p>Discover stories, explore new worlds, and learn something new.</p>
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search for your favorite book..."
+            >
+        </section>
+
+        <section id="categories">
+            <h2>Explore Book Categories</h2>
+
+            <div id="categoryList">
+                <button>All Books</button>
+                <button>Romance</button>
+                <button>Fantasy</button>
+                <button>IT & Technology</button>
+                <button>Mystery & Thriller</button>
+                <button>Science Fiction</button>
+                <button>Horror</button>
+                <button>Adventure</button>
+                <button>Self-Help</button>
+            </div>
+        </section>
+
+        
+<section id="books">
+    <h2>Our Book Collection</h2>
+
+    <div id="productList">
+
+        <div class="book-card">
+            <img src="https://covers.openlibrary.org/b/isbn/9780141439518-L.jpg" alt="Pride and Prejudice">
+            <h3>Pride and Prejudice</h3>
+            <p>Jane Austen</p>
+            <h4>₱350.00</h4>
+            <p>Available Stock: <span class="stock">10</span></p>
+            <label>Quantity:</label>
+            <input type="number" class="quantity" value="1" min="1" max="10">
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="book-card">
+            <img src="https://covers.openlibrary.org/b/isbn/9780743273565-L.jpg" alt="The Great Gatsby">
+            <h3>The Great Gatsby</h3>
+            <p>F. Scott Fitzgerald</p>
+            <h4>₱400.00</h4>
+            <p>Available Stock: <span class="stock">10</span></p>
+            <label>Quantity:</label>
+            <input type="number" class="quantity" value="1" min="1" max="10">
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="book-card">
+            <img src="https://covers.openlibrary.org/b/isbn/9780547928227-L.jpg" alt="The Hobbit">
+            <h3>The Hobbit</h3>
+            <p>J.R.R. Tolkien</p>
+            <h4>₱450.00</h4>
+            <p>Available Stock: <span class="stock">10</span></p>
+            <label>Quantity:</label>
+            <input type="number" class="quantity" value="1" min="1" max="10">
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="book-card">
+            <img src="https://covers.openlibrary.org/b/isbn/9780590353427-L.jpg" alt="Harry Potter">
+            <h3>Harry Potter and the Sorcerer's Stone</h3>
+            <p>J.K. Rowling</p>
+            <h4>₱500.00</h4>
+            <p>Available Stock: <span class="stock">10</span></p>
+            <label>Quantity:</label>
+            <input type="number" class="quantity" value="1" min="1" max="10">
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="book-card">
+            <img src="https://covers.openlibrary.org/b/isbn/9780062315007-L.jpg" alt="The Alchemist">
+            <h3>The Alchemist</h3>
+            <p>Paulo Coelho</p>
+            <h4>₱380.00</h4>
+            <p>Available Stock: <span class="stock">10</span></p>
+            <label>Quantity:</label>
+            <input type="number" class="quantity" value="1" min="1" max="10">
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="book-card">
+            <img src="https://covers.openlibrary.org/b/isbn/9780735211292-L.jpg" alt="Atomic Habits">
+            <h3>Atomic Habits</h3>
+            <p>James Clear</p>
+            <h4>₱650.00</h4>
+            <p>Available Stock: <span class="stock">10</span></p>
+            <label>Quantity:</label>
+            <input type="number" class="quantity" value="1" min="1" max="10">
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="book-card">
+            <img src="https://covers.openlibrary.org/b/isbn/9780525478812-L.jpg" alt="The Fault in Our Stars">
+            <h3>The Fault in Our Stars</h3>
+            <p>John Green</p>
+            <h4>₱420.00</h4>
+            <p>Available Stock: <span class="stock">10</span></p>
+            <label>Quantity:</label>
+            <input type="number" class="quantity" value="1" min="1" max="10">
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="book-card">
+            <img src="https://covers.openlibrary.org/b/isbn/9781501110368-L.jpg" alt="It Ends with Us">
+            <h3>It Ends with Us</h3>
+            <p>Colleen Hoover</p>
+            <h4>₱450.00</h4>
+            <p>Available Stock: <span class="stock">10</span></p>
+            <label>Quantity:</label>
+            <input type="number" class="quantity" value="1" min="1" max="10">
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="book-card">
+            <img src="https://covers.openlibrary.org/b/isbn/9781250301697-L.jpg" alt="The Silent Patient">
+            <h3>The Silent Patient</h3>
+            <p>Alex Michaelides</p>
+            <h4>₱180.00</h4>
+            <p>Available Stock: <span class="stock">10</span></p>
+            <label>Quantity:</label>
+            <input type="number" class="quantity" value="1" min="1" max="10">
+            <button>Add to Cart</button>
+        </div>
+
+    </div>
+
+    <div id="apiResults"></div>
+</section>
+
+
+        
+<section id="cart">
+    <h2>My Shopping Cart 🛒</h2>
+
+    <div id="cartItems">
+        Your cart is currently empty.
+    </div>
+
+    <h3>
+        Total: ₱<span id="cartTotal">0.00</span>
+    </h3>
+
+    <button id="checkoutBtn" type="button">Place Order</button>
+</section>
+
+<section id="orderConfirmation" style="display: none;">
+    <h2>✅ Order Placed Successfully!</h2>
+    <p>Thank you for shopping at Hello Books!</p>
+
+    <h3>Order Summary</h3>
+    <div id="orderDetails"></div>
+
+    <h3>Total Amount: ₱<span id="orderTotal">0.00</span></h3>
+
+    <p>Your order has been confirmed.</p>
+
+    <button id="continueShopping">Continue Shopping</button>
+</section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Hello Books. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
+#books {
+    background-image:
+        linear-gradient(
+            rgba(248, 246, 242, 0.78),
+            rgba(248, 246, 242, 0.78)
+        ),
+        url("https://images.unsplash.com/photo-1507842217343-583bb7270b66");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    padding: 60px 5%;
+}
