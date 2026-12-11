@@ -1,6 +1,11 @@
 from http.server import BaseHTTPRequestHandler, HTTPServer
 import json
 import subprocess
+from http.server import BaseHTTPRequestHandler, HTTPServer
+import json
+import subprocess
+import os
+from pathlib import Path
 from pathlib import Path
 
 COBOL_PROGRAM = Path(__file__).with_name("order_processor")
@@ -65,8 +70,8 @@ class OrderAPI(BaseHTTPRequestHandler):
             self.send_json(500, {"error": str(error)})
 
 
-server = HTTPServer(("0.0.0.0", 8000), OrderAPI)
+port = int(os.environ.get("PORT", 8000))
 
-print("Hello Books API is running on port 8000")
-
+server = HTTPServer(("0.0.0.0", port), OrderAPI)
+print(f"Hello Books API is running on port {port}")
 server.serve_forever()
