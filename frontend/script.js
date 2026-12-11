@@ -136,7 +136,8 @@ checkoutBtn.addEventListener("click", async function() {
 for (const book of cart) {
 
     const response = await fetch(
-        "https://refactored-space-xylophone-77x4w9j4q6w7hr757-8000.app.github.dev/api/order",
+        
+"https://hello-books-api-b9yx.onrender.com/api/order",
         {
             method: "POST",
             headers: {
